@@ -11,3 +11,9 @@ Idag har jag gjort klart Desktopskissen och kommit på alla funktioner som den s
 Nästa gång ska jag programmera lite mer där mitt mål är att jag ska ha ett SVG julträd men förhoppningsvis några jul dekorationer. 
 __________________________________________________________________________________________________________________________
 
+10 Januari 2019
+
+Idag har jag gjort en funktionerande juldekoration som jag kan använda i både mebile och desktopverisonen. Ett problem som jag stötte på var att strulade med klick funktioner, att när man klickar på något så ska en event hända. 
+
+Nästa gång ska jag börja på mobile first.
+
